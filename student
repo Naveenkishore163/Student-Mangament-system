@@ -1,0 +1,43 @@
+-- STUDENT MANAGEMENT SYSTEM PROJECT
+
+-- Create Database
+CREATE DATABASE StudentManagementSystem;
+
+-- Use Database
+USE StudentManagementSystem;
+
+-- Create Student Table
+CREATE TABLE Student(
+    StudentID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Department VARCHAR(50),
+    Gender VARCHAR(10),
+    Age INT,
+    Mark INT
+);
+
+-- Insert Student Records
+INSERT INTO Student VALUES
+(1,'Arun','CSE','Male',20,85),
+(2,'Priya','IT','Female',19,90),
+(3,'Kavin','ECE','Male',21,78),
+(4,'Divya','CSE','Female',20,88);
+
+-- View All Records
+SELECT * FROM Student;
+
+-- Search Student
+SELECT * FROM Student
+WHERE StudentID = 1;
+
+-- Update Student Mark
+UPDATE Student
+SET Mark = 95
+WHERE StudentID = 2;
+
+-- Delete Student Record
+DELETE FROM Student
+WHERE StudentID = 3;
+
+-- Display Final Records
+SELECT * FROM Student;
